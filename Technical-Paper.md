@@ -1,5 +1,3 @@
-# Technical Paper
-
 ## Code Structure
 
 The code is divided into 5 files.
